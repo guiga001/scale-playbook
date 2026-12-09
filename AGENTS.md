@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Publication architecture
+- Keep the editorial catalog metadata separate from the researched chapter content so search and navigation remain lightweight.
+- Render the complete book from a single structured chapter dataset in both the reader and the downloadable PDF to avoid divergent editions.
+- Keep reading and session bookmarks client-side without account requirements; this publication has no persistent user backend.
